@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(120deg, #0a0a23 0%, #181830 100%);
+  color: #fff;
+  font-family: 'Orbitron', 'Inter', 'sans-serif';
+  min-height: 100vh;
+  overflow-x: hidden;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main, section, footer {
+  backdrop-filter: blur(8px) saturate(1.2);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #181830;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #a259ff 0%, #00dbff 100%);
+  border-radius: 8px;
+}
+
+.glass {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  box-shadow: 0 4px 32px 0 rgba(0,0,0,0.25);
+  backdrop-filter: blur(12px) saturate(1.5);
+}
+
+.neon-text {
+  text-shadow: 0 0 8px #a259ff, 0 0 16px #00dbff;
+}
+
+.glow {
+  box-shadow: 0 0 24px 4px #a259ff, 0 0 48px 8px #00dbff;
+}
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
